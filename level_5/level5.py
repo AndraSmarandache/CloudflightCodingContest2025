@@ -16,7 +16,7 @@ def load_dataset(path: Path) -> Tuple[np.ndarray, np.ndarray, np.ndarray, np.nda
     arrivals = (
         df.pivot(index="day", columns="bop", values="arrivals")
         .reindex(index=days, columns=bops)
-        .to_numpy(dtype=np.float32)
+        .to_numpy(dtype=np.float32, copy=True)
     )
     occupancy = (
         df.pivot(index="day", columns="bop", values="Occupancy")

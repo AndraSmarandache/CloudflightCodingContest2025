@@ -1,10 +1,10 @@
-# CloudLight Coding Contest 2025 - Data/AI Solutions
+# Cloudflight Coding Contest 2025 · Data/AI
 
 **Team Darkside: Smarandache Andra + Smarandache Alexandru**
 
 ## Overview
 
-Solutions for the CloudLight Coding Contest 2025 Data/AI section. The competition consisted of 6 progressive levels, each requiring different data processing techniques, algorithms, and machine learning approaches.
+Six Python solutions for the Data/AI track, covering data parsing, gradient boosting, classification, and forecasting.
 
 ## Results
 
@@ -49,7 +49,7 @@ Solutions for the CloudLight Coding Contest 2025 Data/AI section. The competitio
 
 ## Technologies
 
-- **Python 3.13+**
+- **Python 3.12+**
 - **pandas**: Data manipulation and analysis
 - **numpy**: Numerical operations
 - **scikit-learn**: Machine learning models
@@ -59,40 +59,21 @@ Solutions for the CloudLight Coding Contest 2025 Data/AI section. The competitio
 
 ## Project Structure
 
-```
-.
-├── Documentation.docx
-├── level_1/
-│   ├── level1.pdf
-│   ├── level1.py
-│   └── level_1_*.in/out
-├── level_2/
-│   ├── level2.pdf
-│   ├── level2.py
-│   └── level_2_*.in/out
-├── level_3/
-│   ├── level3.pdf
-│   ├── level3.py
-│   └── level_3_*.in/out
-├── level_4/
-│   ├── level4.pdf
-│   ├── level4.py
-│   └── level_4.in/out
-├── level_5/
-│   ├── level5.pdf
-│   ├── level5.py
-│   └── level_5.in/out
-└── level_6/
-    ├── level6.pdf
-    ├── level6.py
-    └── level_6.in/out
-```
+Each level has its own problem statement, Python solution, and input/output files. See [the full write-up](Documentation.docx) or browse [Level 1](level_1/), [Level 2](level_2/), [Level 3](level_3/), [Level 4](level_4/), [Level 5](level_5/), and [Level 6](level_6/).
 
 ## Usage
 
-Each level can be run independently:
+From the repository root, try the sample for Level 1 with Python alone:
 
 ```bash
+python level_1/level1.py level_1/level_1_sample.in
+```
+
+For the full set, install the numeric and ML dependencies in a virtual environment. The scripts write their predictions alongside the inputs and can overwrite checked-in output files.
+
+```bash
+python -m pip install -r requirements.txt
+
 # Level 1
 python level_1/level1.py
 
